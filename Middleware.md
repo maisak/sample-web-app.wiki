@@ -1,0 +1,2 @@
+## Services and configs registration
+Registration is moved to separate class [ServiceCollectionExtensions.cs](https://github.com/maisak/sample-web-app/blob/develop/src/Sample/Middleware/ServiceCollectionExtensions.cs) to make Startup.cs cleaner.
