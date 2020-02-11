@@ -1,1 +1,2 @@
-Welcome to the sample-web-app wiki!
+Sample web app
+
